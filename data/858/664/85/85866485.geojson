@@ -19,6 +19,13 @@
     "lbl:latitude":45.507034,
     "lbl:longitude":-73.55346,
     "lbl:max_zoom":18.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Wikidata item Q1529351: \"Old Montreal\"",
+            "property":"name:eng_x_preferred",
+            "url":"https://www.wikidata.org/wiki/Q1529351"
+        }
+    ],
     "mps:latitude":45.506935,
     "mps:longitude":-73.552891,
     "mz:hierarchy_label":1,
@@ -38,9 +45,7 @@
         "Vieux-Montr\u00e9al"
     ],
     "name:eng_x_preferred":[
-        "Vieux Montr\u00e9al"
-    ],
-    "name:eng_x_variant":[
+        "Vieux Montr\u00e9al",
         "Old Montreal"
     ],
     "name:est_x_preferred":[
@@ -133,7 +138,7 @@
     "wof:lang":[
         "fre"
     ],
-    "wof:lastmodified":1690863990,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vieux Montr\u00e9al",
     "wof:parent_id":1108955761,
     "wof:placetype":"neighbourhood",

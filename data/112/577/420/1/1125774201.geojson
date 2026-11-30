@@ -16,6 +16,13 @@
     "lbl:longitude":-122.028493,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6173614: \"Vedder Crossing\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6173614"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -54,6 +61,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6173614,
         "gp:id":23404991,
         "qs_pg:id":367466,
         "wd:id":"Q16902589"
@@ -71,7 +79,7 @@
         }
     ],
     "wof:id":1125774201,
-    "wof:lastmodified":1566520357,
+    "wof:lastmodified":1796066469,
     "wof:name":"Vedder Crossing",
     "wof:parent_id":890458867,
     "wof:placetype":"locality",

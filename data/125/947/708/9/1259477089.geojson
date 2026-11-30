@@ -27,6 +27,12 @@
     "lbl:bbox":"-78.21935,60.78056,-78.17935,60.82056",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8176342960651: \"34bdcb27-c7cf-4711-a5b2-24dae7cbdf70\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -79,6 +85,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":5882994,
+        "ovtr:id":"34bdcb27-c7cf-4711-a5b2-24dae7cbdf70",
         "wk:page":"Akulivik"
     },
     "wof:country":"CA",
@@ -93,7 +100,7 @@
         }
     ],
     "wof:id":1259477089,
-    "wof:lastmodified":1566520546,
+    "wof:lastmodified":1796066469,
     "wof:name":"Akulivik",
     "wof:parent_id":890457169,
     "wof:placetype":"locality",

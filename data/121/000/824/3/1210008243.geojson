@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.01873,45.96345,-63.97873,46.00345",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8757727104295: \"7513654f-c0be-4176-a0ea-51de720d146a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -39,6 +45,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6166389,
+        "ovtr:id":"7513654f-c0be-4176-a0ea-51de720d146a",
         "wk:page":"Tidnish_Cross_Roads"
     },
     "wof:country":"CA",
@@ -53,7 +60,7 @@
         }
     ],
     "wof:id":1210008243,
-    "wof:lastmodified":1566519201,
+    "wof:lastmodified":1796066469,
     "wof:name":"Tidnish Cross Roads",
     "wof:parent_id":890457197,
     "wof:placetype":"locality",

@@ -26,6 +26,12 @@
     "lbl:bbox":"-64.6975,44.377,-64.6575,44.417",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8588232279181: \"93bd78b5-32d3-4f34-aa00-2fb75d21d703\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -42,6 +48,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":5891935,
+        "ovtr:id":"93bd78b5-32d3-4f34-aa00-2fb75d21d703",
         "wk:page":"Bakers_Settlement%2C_Nova_Scotia"
     },
     "wof:country":"CA",
@@ -56,7 +63,7 @@
         }
     ],
     "wof:id":1226164025,
-    "wof:lastmodified":1566520581,
+    "wof:lastmodified":1796066469,
     "wof:name":"Bakers Settlement",
     "wof:parent_id":890457729,
     "wof:placetype":"locality",

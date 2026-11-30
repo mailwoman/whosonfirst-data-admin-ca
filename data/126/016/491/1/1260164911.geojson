@@ -27,6 +27,12 @@
     "lbl:bbox":"-65.97247,58.67143,-65.93247,58.71143",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8752200996847: \"858b4c42-cc2b-48e2-8818-df296e3fc11d\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -76,6 +82,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":5989203,
+        "ovtr:id":"858b4c42-cc2b-48e2-8818-df296e3fc11d",
         "wk:page":"Kangiqsualujjuaq"
     },
     "wof:country":"CA",
@@ -90,7 +97,7 @@
         }
     ],
     "wof:id":1260164911,
-    "wof:lastmodified":1566519235,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kangiqsualujjuaq",
     "wof:parent_id":890457169,
     "wof:placetype":"locality",

@@ -13,6 +13,13 @@
     "lbl:latitude":45.501148,
     "lbl:longitude":-73.425362,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6138369: \"Saint-Hubert\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6138369"
+        }
+    ],
     "mps:latitude":45.484396,
     "mps:longitude":-73.408372,
     "mz:hierarchy_label":1,
@@ -76,6 +83,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6138369,
         "wd:id":"Q3462426"
     },
     "wof:country":"CA",
@@ -91,7 +99,7 @@
         }
     ],
     "wof:id":1108961057,
-    "wof:lastmodified":1690864091,
+    "wof:lastmodified":1796066469,
     "wof:name":"Saint-Hubert",
     "wof:parent_id":101738793,
     "wof:placetype":"borough",

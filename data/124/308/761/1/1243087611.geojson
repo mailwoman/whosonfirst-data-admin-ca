@@ -26,6 +26,12 @@
     "lbl:bbox":"-79.30432,44.22703,-79.26432,44.26703",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8700417079955: \"6a6a52b8-661f-4914-8fcb-55753c48fe32\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":5918776
+        "gn:id":5918776,
+        "ovtr:id":"6a6a52b8-661f-4914-8fcb-55753c48fe32"
     },
     "wof:country":"CA",
     "wof:geomhash":"0f8ce639e04689f35be791e796a104db",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1243087611,
-    "wof:lastmodified":1566520471,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cedarbrae",
     "wof:parent_id":890458415,
     "wof:placetype":"locality",

@@ -27,6 +27,12 @@
     "lbl:bbox":"-69.63472,61.01375,-69.59472,61.05375",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8637618726402: \"bb32d32b-40ef-48b0-a818-cd92ecab213f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -67,6 +73,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gn:id":6114894,
+        "ovtr:id":"bb32d32b-40ef-48b0-a818-cd92ecab213f",
         "wk:page":"Quaqtaq"
     },
     "wof:country":"CA",
@@ -81,7 +88,7 @@
         }
     ],
     "wof:id":1310590273,
-    "wof:lastmodified":1566519359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Quaqtaq",
     "wof:parent_id":890457169,
     "wof:placetype":"locality",

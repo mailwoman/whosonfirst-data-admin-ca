@@ -14,6 +14,12 @@
     "lbl:longitude":-95.445529,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8930993071911: \"8e9abf94-30e5-4830-bfd2-f9d47645008a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":52.011146,
     "mps:longitude":-95.445529,
     "mz:hierarchy_label":1,
@@ -58,6 +64,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":2553,
+        "ovtr:id":"8e9abf94-30e5-4830-bfd2-f9d47645008a",
         "statcan:nid":"ebbeea62bbe211d892e2080020a0f4c9",
         "wd:id":"Q6650187"
     },
@@ -74,7 +81,7 @@
         }
     ],
     "wof:id":101745897,
-    "wof:lastmodified":1722051458,
+    "wof:lastmodified":1796066469,
     "wof:name":"Little Grand Rapids 14",
     "wof:parent_id":1158869039,
     "wof:placetype":"locality",

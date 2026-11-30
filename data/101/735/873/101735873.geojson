@@ -11,10 +11,17 @@
     "geom:longitude":-75.775418,
     "gn:population":812129,
     "iso:country":"CA",
-    "lbl:latitude":45.209415,
-    "lbl:longitude":-75.783876,
+    "lbl:latitude":45.41117,
+    "lbl:longitude":-75.69812,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6094817: \"45.41117\t-75.69812\"",
+            "property":"lbl:latitude",
+            "url":"https://www.geonames.org/6094817"
+        }
+    ],
     "mps:latitude":45.209415,
     "mps:longitude":-75.783876,
     "mz:hierarchy_label":1,
@@ -654,7 +661,7 @@
         "quattroshapes_pg",
         "quattroshapes"
     ],
-    "src:lbl_centroid":"mapshaper",
+    "src:lbl_centroid":"geonames",
     "src:population":"gn",
     "wof:belongsto":[
         102191575,
@@ -703,7 +710,7 @@
     "wof:lang":[
         "eng"
     ],
-    "wof:lastmodified":1722051527,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Ottawa",
     "wof:parent_id":890458681,

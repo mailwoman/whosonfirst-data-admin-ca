@@ -26,6 +26,12 @@
     "lbl:bbox":"-75.72,45.26333,-75.68,45.30333",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8706850495085: \"a11f5009-aacb-4a26-92f4-658221e11fd7\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":5976511
+        "gn:id":5976511,
+        "ovtr:id":"a11f5009-aacb-4a26-92f4-658221e11fd7"
     },
     "wof:country":"CA",
     "wof:geomhash":"1556b79377463f5a277a533ef8a8c3b8",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1310391057,
-    "wof:lastmodified":1566519345,
+    "wof:lastmodified":1796066469,
     "wof:name":"Honeygables",
     "wof:parent_id":890458681,
     "wof:placetype":"locality",

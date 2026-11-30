@@ -26,6 +26,12 @@
     "lbl:bbox":"-81.41428,45.12532,-81.37428,45.16532",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8121130430235: \"d6db2c2c-a07b-41b9-8488-8436ce992616\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":5908948
+        "gn:id":5908948,
+        "ovtr:id":"d6db2c2c-a07b-41b9-8488-8436ce992616"
     },
     "wof:country":"CA",
     "wof:geomhash":"a57bf91a28ae07a8ce7ef989981a6159",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293674627,
-    "wof:lastmodified":1566519063,
+    "wof:lastmodified":1796066469,
     "wof:name":"Brinkman's Corners",
     "wof:parent_id":890457581,
     "wof:placetype":"locality",

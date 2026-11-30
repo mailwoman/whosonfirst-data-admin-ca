@@ -26,6 +26,12 @@
     "lbl:bbox":"-60.73989,45.71094,-60.69989,45.75094",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8275672212918: \"ee6119bf-b6a4-481e-a2b3-dd512a25d291\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6070912
+        "gn:id":6070912,
+        "ovtr:id":"ee6119bf-b6a4-481e-a2b3-dd512a25d291"
     },
     "wof:country":"CA",
     "wof:geomhash":"c1494dabf128837bbef30a7f0a1c7223",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1226237045,
-    "wof:lastmodified":1566520603,
+    "wof:lastmodified":1796066469,
     "wof:name":"McNabs Cove",
     "wof:parent_id":890458419,
     "wof:placetype":"locality",

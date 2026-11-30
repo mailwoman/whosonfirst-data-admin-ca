@@ -29,6 +29,13 @@
     "lbl:longitude":-82.741021,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 5992526: \"Kingsville\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/5992526"
+        }
+    ],
     "mps:latitude":41.940618,
     "mps:longitude":-82.741021,
     "mz:hierarchy_label":1,
@@ -119,7 +126,7 @@
         101740757
     ],
     "wof:concordances":{
-        "gn:id":5992525,
+        "gn:id":5992526,
         "gp:id":4359,
         "qs_pg:id":224311,
         "statcan:nid":"12072328d05311d892e2080020a0f4c9",
@@ -149,7 +156,7 @@
         }
     ],
     "wof:id":101736043,
-    "wof:lastmodified":1722051533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kingsville",
     "wof:parent_id":85682057,
     "wof:placetype":"locality",

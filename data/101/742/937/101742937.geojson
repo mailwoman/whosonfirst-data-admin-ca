@@ -14,6 +14,12 @@
     "lbl:longitude":-126.472769,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8823575342842: \"8e4f669a-14a0-4e03-af07-20ad94812837\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":49.391931,
     "mps:longitude":-126.472769,
     "mz:hierarchy_label":1,
@@ -50,6 +56,7 @@
     "wof:breaches":[],
     "wof:concordances":{
         "gp:id":9738,
+        "ovtr:id":"8e4f669a-14a0-4e03-af07-20ad94812837",
         "qs_pg:id":915633,
         "statcan:nid":"ee186a94ba3511d892e2080020a0f4c9"
     },
@@ -69,7 +76,7 @@
         }
     ],
     "wof:id":101742937,
-    "wof:lastmodified":1722051505,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hesquiat 1",
     "wof:parent_id":890458599,
     "wof:placetype":"locality",

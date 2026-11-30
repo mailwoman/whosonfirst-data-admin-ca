@@ -29,6 +29,12 @@
     "lbl:longitude":-76.369634,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8846402032509: \"6b8f21c6-c57f-40be-a63d-d1cca814c70c\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":51.647731,
     "mps:longitude":-76.369634,
     "mz:hierarchy_label":1,
@@ -71,6 +77,7 @@
     "wof:concordances":{
         "gn:id":6087000,
         "gp:id":23394717,
+        "ovtr:id":"6b8f21c6-c57f-40be-a63d-d1cca814c70c",
         "statcan:nid":"0474b3f410664779961a2ffe7481218f",
         "wd:id":"Q3337986",
         "wk:page":"Nemiscau%2C_Quebec"
@@ -93,7 +100,7 @@
         }
     ],
     "wof:id":101747985,
-    "wof:lastmodified":1722051535,
+    "wof:lastmodified":1796066469,
     "wof:name":"Nemiscau",
     "wof:parent_id":890457169,
     "wof:placetype":"locality",

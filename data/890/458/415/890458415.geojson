@@ -9,6 +9,7 @@
     "geom:bbox":"-79.775504,43.749846,-79.156097,44.459784",
     "geom:latitude":44.074047,
     "geom:longitude":-79.428377,
+    "gn:population":1032524,
     "gp:adm0":23424775,
     "iso:country":"CA",
     "label:eng_x_preferred_longname":[
@@ -21,6 +22,18 @@
     "lbl:longitude":-79.407214,
     "lbl:max_zoom":10.0,
     "lbl:min_zoom":8.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6185560: \"population 1032524 (York, ADM2, admin2 3519)\"",
+            "property":"wof:population",
+            "url":"https://www.geonames.org/6185560"
+        },
+        {
+            "citation":"GeoNames row 6185560: \"6185560 | York | alternatenames Regional Municipality of York,York,York Region | A | ADM2 | CA | admin1 08 | admin2 3519 | population 1032524\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6185560"
+        }
+    ],
     "mps:latitude":43.978219,
     "mps:longitude":-79.407214,
     "mz:hierarchy_label":1,
@@ -315,6 +328,7 @@
         "unknown"
     ],
     "src:lbl_centroid":"mapshaper",
+    "src:population":"geonames",
     "statcan:cdname":"York",
     "statcan:cdtype":"RM",
     "statcan:cduid":"3519",
@@ -329,6 +343,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6185560,
         "gp:id":29375112,
         "qs_pg:id":1291330,
         "statcan:cduid":"3519",
@@ -350,12 +365,13 @@
         }
     ],
     "wof:id":890458415,
-    "wof:lastmodified":1695886571,
+    "wof:lastmodified":1796066469,
     "wof:name":"York",
     "wof:parent_id":85682057,
     "wof:placetype":"county",
     "wof:placetype_local":"census division",
-    "wof:population_rank":0,
+    "wof:population":1032524,
+    "wof:population_rank":12,
     "wof:repo":"whosonfirst-data-admin-ca",
     "wof:superseded_by":[],
     "wof:supersedes":[

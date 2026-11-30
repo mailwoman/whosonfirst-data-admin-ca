@@ -26,6 +26,12 @@
     "lbl:bbox":"-77.17833,44.68889,-77.13833,44.72889",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8205345874690: \"861e2d8d-0013-4eae-b845-ccb27468c95e\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":5954761
+        "gn:id":5954761,
+        "ovtr:id":"861e2d8d-0013-4eae-b845-ccb27468c95e"
     },
     "wof:country":"CA",
     "wof:geomhash":"aa30ad9eb893dcffa60598b8068c6735",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1293186423,
-    "wof:lastmodified":1566519071,
+    "wof:lastmodified":1796066469,
     "wof:name":"Flinton Corner",
     "wof:parent_id":890457185,
     "wof:placetype":"locality",

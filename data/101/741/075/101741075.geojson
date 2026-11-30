@@ -17,6 +17,16 @@
     "lbl:longitude":-123.11874,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row names id=101741075 name=Gastown language=eng privateuse=colloquial: \"Gastown is a neighbourhood inside Vancouver and GVRD is the Greater Vancouver Regional District (held as county 890457467), so both are different places.\"",
+            "property":"name:eng_x_colloquial"
+        },
+        {
+            "citation":"Mailwoman gazetteer row names id=101741075 name=GVRD language=eng privateuse=colloquial: \"Gastown is a neighbourhood inside Vancouver and GVRD is the Greater Vancouver Regional District (held as county 890457467), so both are different places.\"",
+            "property":"name:eng_x_colloquial"
+        }
+    ],
     "mps:latitude":49.255176,
     "mps:longitude":-123.114695,
     "mz:categories":[],
@@ -126,8 +136,6 @@
     "name:eng_x_colloquial":[
         "Van.",
         "YVR",
-        "GVRD",
-        "Gastown",
         "Brollywood",
         "The City",
         "The Couve",
@@ -682,7 +690,7 @@
         }
     ],
     "wof:id":101741075,
-    "wof:lastmodified":1690864822,
+    "wof:lastmodified":1796066469,
     "wof:megacity":1,
     "wof:name":"Vancouver",
     "wof:parent_id":890457467,

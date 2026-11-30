@@ -15,6 +15,12 @@
     "lbl:longitude":-89.883284,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8395187197908: \"d3451069-41e0-4df6-aba4-e0c4514d4e4f\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -199,7 +205,9 @@
         890456531
     ],
     "wof:breaches":[],
-    "wof:concordances":{},
+    "wof:concordances":{
+        "ovtr:id":"d3451069-41e0-4df6-aba4-e0c4514d4e4f"
+    },
     "wof:country":"CA",
     "wof:created":1499130623,
     "wof:geomhash":"55ea8e48304bcf680060ca139ef6f532",
@@ -213,7 +221,7 @@
         }
     ],
     "wof:id":1141906669,
-    "wof:lastmodified":1636414463,
+    "wof:lastmodified":1796066469,
     "wof:name":"Big Beaver House",
     "wof:parent_id":890456531,
     "wof:placetype":"locality",

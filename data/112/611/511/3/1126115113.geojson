@@ -13,6 +13,13 @@
     "lbl:latitude":46.858475,
     "lbl:longitude":-71.187964,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6325478: \"Beauport\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6325478"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:is_funky":0,
@@ -106,6 +113,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6325478,
         "wd:id":"Q1659468"
     },
     "wof:country":"CA",
@@ -121,7 +129,7 @@
         }
     ],
     "wof:id":1126115113,
-    "wof:lastmodified":1690865263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Beauport",
     "wof:parent_id":101737491,
     "wof:placetype":"borough",

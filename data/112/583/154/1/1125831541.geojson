@@ -18,6 +18,12 @@
     "lbl:longitude":-71.96026,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8184676952065: \"bb395457-3f2b-4292-bf38-23216c876706\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:min_zoom":12.0,
@@ -85,6 +91,7 @@
     "wof:concordances":{
         "gn:id":5989205,
         "gp:id":4332,
+        "ovtr:id":"bb395457-3f2b-4292-bf38-23216c876706",
         "qs_pg:id":887274
     },
     "wof:country":"CA",
@@ -100,7 +107,7 @@
         }
     ],
     "wof:id":1125831541,
-    "wof:lastmodified":1566520359,
+    "wof:lastmodified":1796066469,
     "wof:name":"Kangiqsujuaq",
     "wof:parent_id":890457169,
     "wof:placetype":"locality",

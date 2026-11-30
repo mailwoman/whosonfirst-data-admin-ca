@@ -30,6 +30,12 @@
     "lbl:longitude":-78.68774,
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8897597393938: \"7c93ab35-e82a-4a42-a94e-98e7a6424175\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mps:latitude":51.397585,
     "mps:longitude":-78.68774,
     "mz:hierarchy_label":1,
@@ -80,6 +86,7 @@
     "wof:concordances":{
         "gn:id":6176565,
         "gp:id":23394719,
+        "ovtr:id":"7c93ab35-e82a-4a42-a94e-98e7a6424175",
         "qs_pg:id":1086076,
         "statcan:nid":"ffa0a3e6bf824e03a232691f5a33c424",
         "wd:id":"Q3566535",
@@ -109,7 +116,7 @@
         }
     ],
     "wof:id":101741455,
-    "wof:lastmodified":1722051534,
+    "wof:lastmodified":1796066469,
     "wof:name":"Waskaganish",
     "wof:parent_id":890457169,
     "wof:placetype":"locality",

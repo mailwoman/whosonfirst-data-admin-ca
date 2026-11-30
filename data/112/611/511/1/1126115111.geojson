@@ -13,6 +13,13 @@
     "lbl:latitude":46.868323,
     "lbl:longitude":-71.270446,
     "lbl:max_zoom":13.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 6325485: \"Charlesbourg\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/6325485"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":1,
     "mz:is_funky":0,
@@ -73,6 +80,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
+        "gn:id":6325485,
         "wd:id":"Q1660491"
     },
     "wof:country":"CA",
@@ -88,7 +96,7 @@
         }
     ],
     "wof:id":1126115111,
-    "wof:lastmodified":1690865263,
+    "wof:lastmodified":1796066469,
     "wof:name":"Charlesbourg",
     "wof:parent_id":101737491,
     "wof:placetype":"borough",

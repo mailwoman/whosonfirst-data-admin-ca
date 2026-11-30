@@ -26,6 +26,12 @@
     "lbl:bbox":"-61.37037,45.65735,-61.33037,45.69735",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8428316405228: \"d4cdfa38-91ae-4c57-b673-56035291e39a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -35,7 +41,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":6063177
+        "gn:id":6063177,
+        "ovtr:id":"d4cdfa38-91ae-4c57-b673-56035291e39a"
     },
     "wof:country":"CA",
     "wof:geomhash":"67d105dc56dd690c5e42d8675291b1ee",
@@ -46,7 +53,7 @@
         }
     ],
     "wof:id":1209127425,
-    "wof:lastmodified":1566519162,
+    "wof:lastmodified":1796066469,
     "wof:name":"Mackdale",
     "wof:parent_id":85633041,
     "wof:placetype":"locality",

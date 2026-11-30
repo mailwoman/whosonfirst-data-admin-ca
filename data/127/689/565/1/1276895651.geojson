@@ -26,6 +26,12 @@
     "lbl:bbox":"-63.28538,45.58015,-63.24538,45.62015",
     "lbl:max_zoom":18.0,
     "lbl:min_zoom":13.5,
+    "mailwoman:sources":[
+        {
+            "citation":"Mailwoman gazetteer row 8546030500943: \"514b2af9-af82-4165-af29-9cde1a2fa64a\"",
+            "property":"wof:concordances"
+        }
+    ],
     "mz:hierarchy_label":1,
     "mz:is_current":-1,
     "mz:min_zoom":12.0,
@@ -38,7 +44,8 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":5918544
+        "gn:id":5918544,
+        "ovtr:id":"514b2af9-af82-4165-af29-9cde1a2fa64a"
     },
     "wof:country":"CA",
     "wof:geomhash":"62a661d6f258797828189a39b820b39d",
@@ -52,7 +59,7 @@
         }
     ],
     "wof:id":1276895651,
-    "wof:lastmodified":1566519103,
+    "wof:lastmodified":1796066469,
     "wof:name":"Cavanagh Mills",
     "wof:parent_id":890458099,
     "wof:placetype":"locality",

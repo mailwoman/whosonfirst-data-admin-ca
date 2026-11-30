@@ -18,6 +18,13 @@
     "lbl:longitude":-80.027986,
     "lbl:max_zoom":13.0,
     "lbl:min_zoom":7.0,
+    "mailwoman:sources":[
+        {
+            "citation":"GeoNames row 5969782: \"Hamilton\"",
+            "property":"wof:concordances",
+            "url":"https://www.geonames.org/5969782"
+        }
+    ],
     "mps:latitude":43.276797,
     "mps:longitude":-80.027986,
     "mz:hierarchy_label":1,
@@ -476,7 +483,7 @@
     ],
     "wof:breaches":[],
     "wof:concordances":{
-        "gn:id":5969785,
+        "gn:id":5969782,
         "gp:id":4125,
         "qs_pg:id":355734,
         "statcan:nid":"f72b1161d05211d892e2080020a0f4c9",
@@ -517,7 +524,7 @@
         }
     ],
     "wof:id":101735515,
-    "wof:lastmodified":1722051533,
+    "wof:lastmodified":1796066469,
     "wof:name":"Hamilton",
     "wof:parent_id":890456341,
     "wof:placetype":"locality",
